@@ -209,7 +209,7 @@
   // Init AOS
   function aos_init() {
     AOS.init({
-      duration: 1000,
+      duration: 100,
       once: true
     });
   }
