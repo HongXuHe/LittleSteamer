@@ -32,7 +32,6 @@ C:\Users\Administrator\Desktop\LittleSteamer\LittleSteamer\LittleSteamer\obj\Deb
 C:\Users\Administrator\Desktop\LittleSteamer\LittleSteamer\LittleSteamer\obj\Debug\netcoreapp2.1\Razor\Views\Home\BookTable.cshtml.g.cs
 E:\GitHub\LittleSteamer\LittleSteamer\bin\Debug\netcoreapp2.1\appsettings.Development.json
 E:\GitHub\LittleSteamer\LittleSteamer\bin\Debug\netcoreapp2.1\appsettings.json
-E:\GitHub\LittleSteamer\LittleSteamer\bin\Debug\netcoreapp2.1\Properties\launchSettings.json
 E:\GitHub\LittleSteamer\LittleSteamer\bin\Debug\netcoreapp2.1\LittleSteamer.deps.json
 E:\GitHub\LittleSteamer\LittleSteamer\bin\Debug\netcoreapp2.1\LittleSteamer.runtimeconfig.json
 E:\GitHub\LittleSteamer\LittleSteamer\bin\Debug\netcoreapp2.1\LittleSteamer.runtimeconfig.dev.json
@@ -40,10 +39,8 @@ E:\GitHub\LittleSteamer\LittleSteamer\bin\Debug\netcoreapp2.1\LittleSteamer.dll
 E:\GitHub\LittleSteamer\LittleSteamer\bin\Debug\netcoreapp2.1\LittleSteamer.pdb
 E:\GitHub\LittleSteamer\LittleSteamer\bin\Debug\netcoreapp2.1\LittleSteamer.Views.dll
 E:\GitHub\LittleSteamer\LittleSteamer\bin\Debug\netcoreapp2.1\LittleSteamer.Views.pdb
-E:\GitHub\LittleSteamer\LittleSteamer\obj\Debug\netcoreapp2.1\LittleSteamer.csprojAssemblyReference.cache
 E:\GitHub\LittleSteamer\LittleSteamer\obj\Debug\netcoreapp2.1\LittleSteamer.AssemblyInfoInputs.cache
 E:\GitHub\LittleSteamer\LittleSteamer\obj\Debug\netcoreapp2.1\LittleSteamer.AssemblyInfo.cs
-E:\GitHub\LittleSteamer\LittleSteamer\obj\Debug\netcoreapp2.1\LittleSteamer.csproj.CoreCompileInputs.cache
 E:\GitHub\LittleSteamer\LittleSteamer\obj\Debug\netcoreapp2.1\LittleSteamer.RazorAssemblyInfo.cache
 E:\GitHub\LittleSteamer\LittleSteamer\obj\Debug\netcoreapp2.1\LittleSteamer.RazorAssemblyInfo.cs
 E:\GitHub\LittleSteamer\LittleSteamer\obj\Debug\netcoreapp2.1\LittleSteamer.TagHelpers.input.cache
@@ -64,3 +61,7 @@ E:\GitHub\LittleSteamer\LittleSteamer\obj\Debug\netcoreapp2.1\LittleSteamer.dll
 E:\GitHub\LittleSteamer\LittleSteamer\obj\Debug\netcoreapp2.1\LittleSteamer.pdb
 E:\GitHub\LittleSteamer\LittleSteamer\obj\Debug\netcoreapp2.1\LittleSteamer.genruntimeconfig.cache
 E:\GitHub\LittleSteamer\LittleSteamer\obj\Debug\netcoreapp2.1\LittleSteamer.csproj.CopyComplete
+E:\GitHub\LittleSteamer\LittleSteamer\bin\Debug\netcoreapp2.1\Dockerfile
+E:\GitHub\LittleSteamer\LittleSteamer\obj\Debug\netcoreapp2.1\LittleSteamer.csproj.CoreCompileInputs.cache
+E:\GitHub\LittleSteamer\LittleSteamer\obj\Debug\netcoreapp2.1\UserSecretsAssemblyInfo.cs
+E:\GitHub\LittleSteamer\LittleSteamer\obj\Debug\netcoreapp2.1\LittleSteamer.csprojAssemblyReference.cache

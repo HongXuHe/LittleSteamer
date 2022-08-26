@@ -63,7 +63,7 @@ using LittleSteamer.Models;
             WriteLiteral("\r\n<!DOCTYPE html>\r\n\r\n<html>\r\n");
             EndContext();
             BeginContext(58, 104, false);
-            __tagHelperExecutionContext = __tagHelperScopeManager.Begin("head", global::Microsoft.AspNetCore.Razor.TagHelpers.TagMode.StartTagAndEndTag, "97fe6d4644a3447d9f18ca823cd387ee", async() => {
+            __tagHelperExecutionContext = __tagHelperScopeManager.Begin("head", global::Microsoft.AspNetCore.Razor.TagHelpers.TagMode.StartTagAndEndTag, "c334cb3a8112492eb464f580f3017ec6", async() => {
                 BeginContext(64, 91, true);
                 WriteLiteral("\r\n    <meta name=\"viewport\" content=\"width=device-width\" />\r\n    <title>BookTable</title>\r\n");
                 EndContext();
@@ -83,7 +83,7 @@ using LittleSteamer.Models;
             WriteLiteral("\r\n");
             EndContext();
             BeginContext(164, 76, false);
-            __tagHelperExecutionContext = __tagHelperScopeManager.Begin("body", global::Microsoft.AspNetCore.Razor.TagHelpers.TagMode.StartTagAndEndTag, "5eac71e2224641e68a4cd81acd43a2f7", async() => {
+            __tagHelperExecutionContext = __tagHelperScopeManager.Begin("body", global::Microsoft.AspNetCore.Razor.TagHelpers.TagMode.StartTagAndEndTag, "e7c06d14a01c40148a91d250e3dd618f", async() => {
                 BeginContext(170, 63, true);
                 WriteLiteral("\r\n    Your booking is success. Looking forward to seeing you!\r\n");
                 EndContext();

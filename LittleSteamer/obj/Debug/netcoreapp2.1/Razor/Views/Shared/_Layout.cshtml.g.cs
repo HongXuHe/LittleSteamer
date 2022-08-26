@@ -54,7 +54,7 @@ using LittleSteamer.Models;
             WriteLiteral("<!DOCTYPE html>\r\n<html>\r\n");
             EndContext();
             BeginContext(25, 15, false);
-            __tagHelperExecutionContext = __tagHelperScopeManager.Begin("head", global::Microsoft.AspNetCore.Razor.TagHelpers.TagMode.StartTagAndEndTag, "1674402989fa46ec9a810a83be4b8bc6", async() => {
+            __tagHelperExecutionContext = __tagHelperScopeManager.Begin("head", global::Microsoft.AspNetCore.Razor.TagHelpers.TagMode.StartTagAndEndTag, "1ccff68527f046a19e20c039722123e1", async() => {
                 BeginContext(31, 2, true);
                 WriteLiteral("\r\n");
                 EndContext();
@@ -74,7 +74,7 @@ using LittleSteamer.Models;
             WriteLiteral("\r\n");
             EndContext();
             BeginContext(42, 32, false);
-            __tagHelperExecutionContext = __tagHelperScopeManager.Begin("body", global::Microsoft.AspNetCore.Razor.TagHelpers.TagMode.StartTagAndEndTag, "2ae4961467504c49827fd5432b8167fc", async() => {
+            __tagHelperExecutionContext = __tagHelperScopeManager.Begin("body", global::Microsoft.AspNetCore.Razor.TagHelpers.TagMode.StartTagAndEndTag, "4716a02b3a044e6fb9f4b9bf53c489fe", async() => {
                 BeginContext(48, 4, true);
                 WriteLiteral("\r\n  ");
                 EndContext();

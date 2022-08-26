@@ -24,7 +24,7 @@ namespace LittleSteamer.Controllers
             ViewBag.CurrentYear = DateTime.Now.Year;
             return View();
         }
-        
+
         [HttpPost]
         public IActionResult BookTable(Book book)
         {
@@ -32,7 +32,7 @@ namespace LittleSteamer.Controllers
             if (SendEmail(_configuration, body))
             {
                 return Ok("OK");
-            }          
+            }
             return BadRequest("Something went wrong, please try again latter!");
         }
         [HttpPost]
@@ -57,8 +57,8 @@ namespace LittleSteamer.Controllers
 
             var smtp = new SmtpClient
             {
-                Host = "smtp.gmail.com",
-                Port = 587,
+                Host = Config.GetSection("host").Value,
+                Port =Convert.ToInt32(Config.GetSection("port").Value),
                 EnableSsl = true,
                 DeliveryMethod = SmtpDeliveryMethod.Network,
                 UseDefaultCredentials = false,
